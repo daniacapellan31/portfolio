@@ -4460,3 +4460,91 @@ html {
     font-weight: 400;
     margin: 0;
 }
+
+/* ==========================================
+   MOBILE HERO — PHOTO AFTER NAME
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 0 !important;
+    }
+
+    .hero-content {
+        display: contents !important;
+    }
+
+    .hero-eyebrow {
+        grid-row: 1;
+    }
+
+    .hero h1 {
+        grid-row: 2;
+    }
+
+    .hero-line {
+        grid-row: 3;
+    }
+
+    .hero .hero-photo-panel {
+        grid-row: 4;
+        width: 100% !important;
+        margin: 24px auto 30px !important;
+    }
+
+    .hero h2 {
+        grid-row: 5;
+    }
+
+    .hero .hero-description {
+        grid-row: 6;
+    }
+
+    .hero-buttons {
+        grid-row: 7;
+    }
+
+    .hero-tech {
+        grid-row: 8;
+    }
+}
+
+/* ==========================================
+   ABOUT ME — MOBILE TITLE ADJUSTMENT
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .about-editorial h2 {
+        font-size: clamp(2.2rem, 8vw, 3rem);
+        line-height: 1.05;
+        letter-spacing: -0.025em;
+    }
+
+    .about-editorial h2 span {
+        display: block;
+    }
+
+}
+
+/* ==========================================
+   MOBILE — UNIFIED SECTION HEADINGS
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .about-editorial h2,
+    .featured-project-heading h2,
+    .additional-projects-heading h2,
+    .skills-heading h2,
+    .contribution-heading h2,
+    .contact-editorial h2 {
+        font-size: clamp(2.2rem, 8vw, 3rem);
+        line-height: 1.05;
+        letter-spacing: -0.025em;
+    }
+
+}
