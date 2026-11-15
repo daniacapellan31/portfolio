@@ -4548,3 +4548,70 @@ html {
     }
 
 }
+
+/* ==========================================
+   DESKTOP — CENTERED SECTION HEADINGS
+   ========================================== */
+
+@media (min-width: 901px) {
+
+    .about-heading,
+    .additional-projects-heading,
+    .skills-heading,
+    .contribution-heading {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+
+    .skills-heading > p,
+    .contribution-heading > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contact-inner > .section-eyebrow,
+    .contact-inner > h2,
+    .contact-inner > .contact-intro {
+        text-align: center;
+    }
+
+    .contact-inner > h2,
+    .contact-inner > .contact-intro {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+/* ==========================================
+   DESKTOP — CENTER CONTACT INFORMATION
+   ========================================== */
+
+@media (min-width: 901px) {
+
+    .contact-options .contact-option {
+        text-align: center;
+        align-items: center;
+    }
+
+    .contact-options .contact-label,
+    .contact-options .contact-option strong {
+        text-align: center;
+    }
+
+}
+
+/* ==========================================
+   DESKTOP — CENTER CONTACT BLOCK
+   ========================================== */
+
+@media (min-width: 901px) {
+
+    .contact-options {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
