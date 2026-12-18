@@ -5679,3 +5679,34 @@ html {
         font-size: clamp(2.1rem, 8vw, 3rem) !important;
     }
 }
+
+/* =====================================================
+   MOBILE HERO COMPACT SPACING
+===================================================== */
+
+@media (max-width: 768px) {
+
+    #home.hero {
+        height: auto !important;
+        min-height: 0 !important;
+        padding-bottom: 18px !important;
+        margin-bottom: 0 !important;
+    }
+
+    #home .hero-content {
+        padding-bottom: 0 !important;
+        margin-bottom: 0 !important;
+    }
+
+    #home .hero-buttons {
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+        gap: 12px !important;
+    }
+
+    #about.about-editorial {
+        padding-top: 24px !important;
+        margin-top: 0 !important;
+    }
+
+}
