@@ -223,7 +223,7 @@ body::after {
 /* Main title */
 .hero h1 {
     font-family: 'Cormorant Garamond', serif;
-    
+
     font-size: 6rem;
 
     font-weight: 600;
@@ -252,7 +252,7 @@ body::after {
 
     margin: 15px auto 35px auto;
 
-    box-shadow: 
+    box-shadow:
         0 5px 15px rgba(209,107,165,0.2);
 }
 
@@ -4614,4 +4614,1068 @@ html {
         margin-right: auto;
     }
 
+}
+
+/* =====================================================
+   PROFESSIONAL HERO — DECEMBER 2026
+===================================================== */
+
+#home.hero h1 {
+    font-size: clamp(3.2rem, 5vw, 5.5rem) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -0.035em !important;
+    margin: 0 !important;
+}
+
+#home .hero-name-line {
+    display: block !important;
+    font: inherit !important;
+    color: inherit !important;
+}
+
+#home .hero-eyebrow {
+    font-size: 0.72rem !important;
+    letter-spacing: 0.18em !important;
+    line-height: 1.6 !important;
+    margin-bottom: 18px !important;
+}
+
+#home .hero-professional-title {
+    line-height: 1.4 !important;
+    margin-bottom: 18px !important;
+}
+
+#home .hero-primary-role {
+    display: block !important;
+    font-size: clamp(1.5rem, 2vw, 2rem) !important;
+    font-weight: 600 !important;
+    color: var(--ink) !important;
+}
+
+#home .hero-secondary-role {
+    display: block !important;
+    font-size: clamp(1.05rem, 1.4vw, 1.45rem) !important;
+    color: var(--ink) !important;
+    margin-top: 5px;
+}
+
+#home .role-separator {
+    color: var(--wine) !important;
+    margin: 0 4px;
+}
+
+#home .hero-ai-role {
+    display: inline-block;
+    color: inherit !important;
+    font: inherit !important;
+    white-space: nowrap;
+}
+
+#home .hero-description {
+    line-height: 1.6 !important;
+}
+
+#home .hero-tech {
+    gap: 8px !important;
+    flex-wrap: wrap !important;
+}
+
+/* Desktop layout */
+
+@media (min-width: 851px) {
+
+    #home.hero {
+        box-sizing: border-box !important;
+        height: auto !important;
+        min-height: 100vh !important;
+        padding: 140px 0 45px 6% !important;
+        margin-top: 0 !important;
+        grid-template-columns:
+            minmax(0, 1.05fr)
+            minmax(0, 0.95fr) !important;
+        align-items: center !important;
+        gap: 30px !important;
+    }
+
+    #home .hero-content {
+        min-width: 0;
+        padding: 0 20px 0 0 !important;
+        margin: 0 !important;
+        text-align: left !important;
+    }
+
+    #home .hero-photo-panel {
+        align-self: center !important;
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+    }
+
+    #home .hero-buttons {
+        justify-content: flex-start !important;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 850px) {
+
+    #home.hero {
+        height: auto !important;
+        min-height: auto !important;
+        padding-top: 120px !important;
+    }
+
+    #home.hero h1 {
+        font-size: clamp(2.4rem, 9vw, 4rem) !important;
+        line-height: 1.05 !important;
+        text-align: center !important;
+    }
+
+    #home .hero-professional-title {
+        text-align: center !important;
+    }
+
+    #home .hero-tech {
+        justify-content: center !important;
+    }
+
+    #home .hero-buttons {
+        justify-content: center !important;
+    }
+}
+
+
+/* =====================================================
+   PROFESSIONAL EXPERIENCE — DECEMBER 2026
+===================================================== */
+
+#experience.experience-editorial {
+    padding: 100px 8%;
+    background: #fdf9f6;
+    scroll-margin-top: 115px;
+}
+
+#experience .experience-heading {
+    max-width: 1100px;
+    margin: 0 auto 50px;
+}
+
+#experience .experience-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.7rem, 4.5vw, 4.5rem);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: var(--ink, #302326);
+    margin: 18px 0;
+}
+
+#experience .experience-heading h2 span {
+    display: block;
+    color: var(--wine, #791634);
+}
+
+#experience .experience-heading p {
+    max-width: 750px;
+    font-size: 1.12rem;
+    line-height: 1.8;
+    color: #67545a;
+}
+
+#experience .experience-list {
+    max-width: 1100px;
+    margin: 0 auto;
+    border-top: 1px solid #e6cad2;
+}
+
+#experience .experience-item {
+    display: grid;
+    grid-template-columns: 75px minmax(0, 1fr);
+    gap: 25px;
+    padding: 40px 0;
+    border-bottom: 1px solid #e6cad2;
+    text-align: left;
+}
+
+#experience .experience-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 500;
+    color: #bb7791;
+    line-height: 1;
+}
+
+#experience .experience-content h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.65rem, 2.5vw, 2.5rem);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--wine, #791634);
+    margin: 0 0 10px;
+}
+
+#experience .experience-company {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--ink, #302326);
+    margin: 0 0 12px;
+}
+
+#experience .experience-date {
+    display: block;
+    font-size: 0.95rem;
+    color: #a65f76;
+    margin-bottom: 15px;
+}
+
+#experience .experience-description {
+    font-size: 1.08rem;
+    line-height: 1.8;
+    color: #67545a;
+    margin-bottom: 20px;
+}
+
+#experience .experience-responsibilities {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 35px;
+    list-style: disc;
+    padding-left: 20px;
+    margin: 20px 0;
+}
+
+#experience .experience-responsibilities li {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: #67545a;
+}
+
+#experience .experience-responsibilities li::marker {
+    color: #bb7791;
+}
+
+#experience .experience-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+#experience .experience-tags span {
+    padding: 7px 14px;
+    border: 1px solid #e6cad2;
+    border-radius: 999px;
+    background: #fff8f8;
+    font-size: 0.9rem;
+    color: #791634;
+}
+
+#experience .experience-project-link {
+    display: inline-block;
+    margin-top: 24px;
+    color: #791634;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #bb7791;
+    padding-bottom: 4px;
+}
+
+#experience .experience-project-link:hover {
+    color: #bb7791;
+}
+
+/* Responsive experience section */
+
+@media (max-width: 768px) {
+
+    #experience.experience-editorial {
+        padding: 65px 7%;
+        scroll-margin-top: 95px;
+    }
+
+    #experience .experience-heading {
+        margin-bottom: 30px;
+    }
+
+    #experience .experience-heading h2 {
+        font-size: clamp(2.3rem, 8vw, 3rem);
+    }
+
+    #experience .experience-item {
+        grid-template-columns: 35px minmax(0, 1fr);
+        gap: 15px;
+        padding: 30px 0;
+    }
+
+    #experience .experience-number {
+        font-size: 1.8rem;
+    }
+
+    #experience .experience-responsibilities {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    #experience .experience-content h3 {
+        font-size: 1.8rem;
+    }
+}
+
+
+
+/* =====================================================
+   EXPERIENCE — EDITORIAL REFINEMENT
+===================================================== */
+
+#experience.experience-editorial {
+    padding: 70px 7% !important;
+    background: #fdf9f6;
+}
+
+#experience .experience-heading {
+    max-width: 1240px;
+    margin: 0 auto 38px !important;
+    text-align: center !important;
+}
+
+#experience .experience-heading h2 {
+    font-size: clamp(2.7rem, 4.5vw, 4.5rem);
+    line-height: 1.05;
+    margin: 16px 0 22px !important;
+    text-align: center !important;
+}
+
+#experience .experience-heading h2 span {
+    display: block;
+}
+
+#experience .experience-heading h2::before,
+#experience .experience-heading h2::after {
+    display: none !important;
+    content: none !important;
+}
+
+#experience .experience-heading p {
+    max-width: 780px;
+    margin: 0 auto !important;
+    text-align: center !important;
+    font-size: 1.02rem;
+    line-height: 1.65;
+}
+
+/* Align experience with About Me */
+
+#experience .experience-list {
+    max-width: 1240px !important;
+    margin: 0 auto !important;
+}
+
+#experience .experience-item {
+    grid-template-columns: 55px minmax(0, 1fr);
+    gap: 22px;
+    padding: 28px 0 !important;
+    align-items: start;
+}
+
+#experience .experience-number {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    padding-top: 10px;
+    color: #bb7791;
+}
+
+#experience .experience-content h3 {
+    font-size: clamp(1.6rem, 2.2vw, 2.1rem);
+    line-height: 1.2;
+    margin: 0 0 8px !important;
+}
+
+#experience .experience-company {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+#experience .experience-description {
+    font-size: 1rem;
+    line-height: 1.65;
+    margin-bottom: 15px;
+}
+
+#experience .experience-responsibilities {
+    gap: 8px 28px;
+    margin: 14px 0;
+}
+
+#experience .experience-responsibilities li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+#experience .experience-tags {
+    gap: 7px;
+    margin-top: 18px;
+}
+
+#experience .experience-tags span {
+    font-size: 0.82rem;
+    padding: 6px 12px;
+}
+
+#experience .experience-project-link {
+    margin-top: 16px;
+    font-size: 0.95rem;
+}
+
+/* Secondary professional experience */
+
+#experience .experience-item:not(:first-child) {
+    padding: 24px 0 !important;
+}
+
+#experience .experience-item:not(:first-child) h3 {
+    font-size: 1.8rem;
+}
+
+#experience .experience-date {
+    font-size: 0.88rem;
+    margin-bottom: 8px;
+}
+
+/* Section spacing */
+
+#about.about-editorial {
+    padding-bottom: 55px !important;
+}
+
+/* Mobile refinement */
+
+@media (max-width: 768px) {
+
+    #experience.experience-editorial {
+        padding: 50px 7% !important;
+    }
+
+    #experience .experience-heading {
+        margin-bottom: 28px !important;
+    }
+
+    #experience .experience-heading h2 {
+        font-size: clamp(2.2rem, 8vw, 3rem);
+    }
+
+    #experience .experience-item {
+        grid-template-columns: 25px minmax(0, 1fr);
+        gap: 12px;
+        padding: 24px 0 !important;
+    }
+
+    #experience .experience-number {
+        font-size: 0.75rem;
+        padding-top: 5px;
+    }
+
+    #experience .experience-content h3 {
+        font-size: 1.65rem;
+    }
+
+    #experience .experience-responsibilities {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    #experience .experience-item:not(:first-child) h3 {
+        font-size: 1.55rem;
+    }
+
+    #about.about-editorial {
+        padding-bottom: 35px !important;
+    }
+}
+
+
+
+/* =====================================================
+   COMPACT EDITORIAL SPACING
+===================================================== */
+
+/* About Me */
+
+#about.about-editorial {
+    padding-top: 50px !important;
+    padding-bottom: 28px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+#about .about-heading {
+    margin-bottom: 40px !important;
+}
+
+#about .about-grid {
+    margin-bottom: 0 !important;
+}
+
+#about .about-story p:last-child {
+    margin-bottom: 0 !important;
+}
+
+/* Professional Experience */
+
+#experience.experience-editorial {
+    padding-top: 38px !important;
+    padding-bottom: 40px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+#experience .experience-heading {
+    margin-bottom: 28px !important;
+}
+
+/* Mobile spacing */
+
+@media (max-width: 768px) {
+
+    #about.about-editorial {
+        padding-top: 35px !important;
+        padding-bottom: 20px !important;
+    }
+
+    #about .about-heading {
+        margin-bottom: 25px !important;
+    }
+
+    #experience.experience-editorial {
+        padding-top: 30px !important;
+        padding-bottom: 30px !important;
+    }
+
+    #experience .experience-heading {
+        margin-bottom: 25px !important;
+    }
+}
+
+
+
+/* =====================================================
+   SKILLS AND SERVICES REFINEMENT
+===================================================== */
+
+#skills.skills-editorial,
+#services.contribution-section {
+    padding-top: 50px !important;
+    padding-bottom: 45px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+#skills .skills-heading,
+#services .contribution-heading {
+    margin-bottom: 35px !important;
+}
+
+#skills .skills-grid,
+#services .contribution-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 25px 35px !important;
+}
+
+#skills .skill-group,
+#services .contribution-item {
+    min-width: 0;
+    height: auto !important;
+}
+
+#skills .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#skills .skill-tags span {
+    font-size: 0.85rem !important;
+    line-height: 1.4;
+}
+
+#skills .skill-group p,
+#services .contribution-item p {
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+    #skills.skills-editorial,
+    #services.contribution-section {
+        padding-top: 35px !important;
+        padding-bottom: 30px !important;
+    }
+
+    #skills .skills-grid,
+    #services .contribution-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px !important;
+    }
+
+    #skills .skills-heading,
+    #services .contribution-heading {
+        margin-bottom: 25px !important;
+    }
+}
+
+
+
+/* =====================================================
+   FINAL EDITORIAL REFINEMENT
+===================================================== */
+
+/* PROFESSIONAL TITLE */
+
+#home h2.hero-professional-title {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px 12px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.15rem, 1.45vw, 1.5rem) !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    margin: 0 0 20px !important;
+    padding: 0 !important;
+}
+
+#home h2.hero-professional-title .professional-role {
+    display: inline-block !important;
+    font: inherit !important;
+    color: var(--ink, #302326) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    white-space: nowrap;
+}
+
+#home .professional-role + .professional-role::before {
+    content: "·";
+    color: var(--wine, #791634);
+    margin-right: 12px;
+}
+
+/* SKILLS AND SERVICES GRID */
+
+#skills .skills-grid,
+#services .contribution-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0 45px !important;
+    border-top: 1px solid rgba(121, 22, 52, 0.12);
+    border-bottom: 0 !important;
+    align-items: stretch !important;
+}
+
+/* Remove disconnected vertical borders */
+
+#skills .skills-grid .skill-group,
+#services .contribution-grid .contribution-item {
+    border: none !important;
+    border-bottom: 1px solid rgba(121, 22, 52, 0.12) !important;
+    padding: 24px 0 !important;
+    margin: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    box-sizing: border-box;
+}
+
+/* Numbering */
+
+#skills .skill-number,
+#services .contribution-item > span {
+    display: block;
+    margin: 0 0 12px !important;
+    font-size: 0.75rem !important;
+    letter-spacing: 0.12em;
+    line-height: 1.2;
+}
+
+/* Consistent titles */
+
+#skills .skill-group h3,
+#services .contribution-item h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.5rem, 2vw, 1.95rem) !important;
+    line-height: 1.2 !important;
+    font-weight: 600 !important;
+    margin: 0 0 12px !important;
+    color: var(--wine, #791634);
+}
+
+/* Descriptions */
+
+#skills .skill-group p,
+#services .contribution-item p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem !important;
+    line-height: 1.65 !important;
+    margin: 0 !important;
+}
+
+/* Technology tags */
+
+#skills .skill-tags {
+    margin-top: 16px !important;
+    gap: 7px !important;
+}
+
+#skills .skill-tags span {
+    padding: 6px 12px !important;
+}
+
+/* Section headings and spacing */
+
+#skills.skills-editorial,
+#services.contribution-section {
+    padding-top: 38px !important;
+    padding-bottom: 35px !important;
+}
+
+#skills .skills-heading,
+#services .contribution-heading {
+    margin-bottom: 28px !important;
+}
+
+/* Tablet */
+
+@media (max-width: 1200px) {
+
+    #home .professional-role + .professional-role::before {
+        content: none;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 850px) {
+
+    #home h2.hero-professional-title {
+        justify-content: center;
+        text-align: center;
+        gap: 5px 14px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    #skills .skills-grid,
+    #services .contribution-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 0 !important;
+    }
+
+    #skills .skills-grid .skill-group,
+    #services .contribution-grid .contribution-item {
+        padding: 22px 0 !important;
+    }
+
+    #skills.skills-editorial,
+    #services.contribution-section {
+        padding-top: 30px !important;
+        padding-bottom: 25px !important;
+    }
+}
+
+
+
+/* =====================================================
+   COMPACT PROFESSIONAL PORTFOLIO
+===================================================== */
+
+/* PROJECT SECTION */
+
+#projects.projects-editorial {
+    padding: 45px 7% 35px !important;
+    margin: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    scroll-margin-top: 115px;
+}
+
+#projects .portfolio-showcase {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+#projects .portfolio-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#projects .portfolio-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.6rem, 4.5vw, 4.2rem);
+    font-weight: 600;
+    line-height: 1.05;
+    margin: 15px 0 0;
+    color: var(--ink, #302326);
+    letter-spacing: -0.035em;
+}
+
+#projects .portfolio-heading h2 span {
+    display: block;
+    color: var(--wine, #791634);
+}
+
+#projects .portfolio-heading h2::after,
+#projects .portfolio-heading h2::before {
+    content: none !important;
+    display: none !important;
+}
+
+/* TWO PROJECTS SIDE BY SIDE */
+
+#projects .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: start;
+}
+
+#projects .portfolio-card {
+    min-width: 0;
+    border: 1px solid rgba(121, 22, 52, 0.13);
+    border-radius: 16px;
+    overflow: hidden;
+    background: #fffdfb;
+    text-align: left;
+}
+
+/* SMALLER PROJECT IMAGES */
+
+#projects .portfolio-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: clamp(180px, 18vw, 260px);
+    padding: 12px;
+    background: #f5f0ed;
+    box-sizing: border-box;
+}
+
+#projects .portfolio-preview img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 260px !important;
+    object-fit: contain !important;
+    border-radius: 8px;
+    box-shadow: none !important;
+}
+
+#projects .portfolio-card-content {
+    padding: 24px;
+}
+
+#projects .portfolio-label {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    color: #b66d84;
+    margin-bottom: 12px;
+}
+
+#projects .portfolio-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    line-height: 1.1;
+    color: #791634;
+    margin: 0 0 5px;
+}
+
+#projects .portfolio-card h4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    color: #302326;
+    margin: 0 0 16px;
+}
+
+#projects .portfolio-card p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.92rem;
+    line-height: 1.75;
+    color: #67545a;
+    margin: 0 0 18px;
+}
+
+/* TECHNOLOGY TAGS */
+
+#projects .portfolio-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+#projects .portfolio-tags span {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.76rem;
+    color: #791634;
+    border: 1px solid #ead5da;
+    border-radius: 999px;
+    padding: 5px 10px;
+}
+
+/* LINKS AND EXPANDABLE DETAILS */
+
+#projects .portfolio-live-link {
+    display: inline-block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #791634;
+    text-decoration: none;
+    margin-bottom: 16px;
+}
+
+#projects .portfolio-details {
+    border-top: 1px solid #ead5da;
+    padding-top: 14px;
+}
+
+#projects .portfolio-details summary {
+    font-size: 0.9rem;
+    color: #791634;
+    cursor: pointer;
+}
+
+#projects .portfolio-details[open] summary {
+    margin-bottom: 16px;
+}
+
+#projects .portfolio-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+#projects .portfolio-gallery img {
+    width: 100% !important;
+    height: 125px !important;
+    object-fit: contain !important;
+    border-radius: 8px;
+    display: block;
+    background: #f5f0ed;
+}
+
+/* ADDITIONAL PROJECTS */
+
+#projects .additional-projects {
+    padding: 40px 0 0 !important;
+    margin: 0 auto !important;
+    max-width: 1240px;
+    min-height: 0 !important;
+}
+
+#projects .additional-projects-heading {
+    margin-bottom: 25px !important;
+}
+
+#projects .additional-projects-heading h2 {
+    font-size: clamp(2.1rem, 3.5vw, 3rem) !important;
+    line-height: 1.1 !important;
+}
+
+#projects .additional-project {
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+/* ABOUT AND EDUCATION */
+
+#about #education {
+    scroll-margin-top: 115px;
+}
+
+#about #education .strength-item {
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+#about #education .strength-item p {
+    margin: 5px 0 !important;
+}
+
+/* COMPACT SECTION HEADINGS */
+
+#experience .experience-heading h2,
+#skills .skills-heading h2,
+#services .contribution-heading h2,
+#about .about-heading h2,
+#contact .contact-inner h2 {
+    font-size: clamp(2.5rem, 4.3vw, 4.2rem) !important;
+    line-height: 1.05 !important;
+}
+
+/* CONTACT */
+
+#contact.contact-editorial {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+}
+
+#contact .contact-options {
+    margin-top: 28px !important;
+}
+
+/* NAVIGATION */
+
+@media (min-width: 769px) {
+
+    .navbar .nav-links {
+        gap: clamp(14px, 2.2vw, 34px) !important;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    #projects.projects-editorial {
+        padding: 35px 6% !important;
+        scroll-margin-top: 95px;
+    }
+
+    #projects .portfolio-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    #projects .portfolio-preview {
+        height: 210px;
+    }
+
+    #projects .portfolio-card-content {
+        padding: 20px;
+    }
+
+    #projects .portfolio-gallery img {
+        height: 100px !important;
+    }
+
+    #about #education {
+        scroll-margin-top: 95px;
+    }
+
+    #experience .experience-heading h2,
+    #skills .skills-heading h2,
+    #services .contribution-heading h2,
+    #about .about-heading h2,
+    #contact .contact-inner h2 {
+        font-size: clamp(2.1rem, 8vw, 3rem) !important;
+    }
 }
