@@ -5710,3 +5710,49 @@ html {
     }
 
 }
+
+/* =====================================================
+   RESUME DOWNLOAD BUTTON
+===================================================== */
+
+#home .hero-buttons {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+}
+
+#home .hero-buttons a {
+    white-space: nowrap;
+}
+
+#home .resume-download {
+    color: var(--wine, #791634) !important;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+#home .resume-download:hover {
+    background: var(--wine, #791634) !important;
+    color: #ffffff !important;
+}
+
+@media (min-width: 851px) {
+
+    #home .hero-buttons a {
+        padding: 0 20px !important;
+        font-size: 1rem !important;
+    }
+}
+
+@media (max-width: 768px) {
+
+    #home .hero-buttons {
+        flex-direction: column !important;
+        align-items: center !important;
+        margin-bottom: 0 !important;
+    }
+
+    #home .hero-buttons a {
+        width: min(100%, 240px) !important;
+        box-sizing: border-box;
+    }
+}
